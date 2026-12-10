@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-08T23:35:27.415Z",
+  "updatedAt": "2026-12-10T03:10:22.930Z",
   "sources": {
     "CEIS": {
-      "date": "20261208",
-      "source": "https://portaldatransparencia.gov.br/download-de-dados/ceis/20261208",
-      "sha256": "b8d93b84fb85414a80b1541db3102f0cf8fb4ce136fcf520922beb850f647680",
-      "bytes": 3428276
+      "date": "20261209",
+      "source": "https://portaldatransparencia.gov.br/download-de-dados/ceis/20261209",
+      "sha256": "c9a6ce22378c73d36c9f3703e10a762c7ab8cc28758a7b8d08dd0cce0f874960",
+      "bytes": 3410963
     },
     "CNEP": {
-      "date": "20261208",
-      "source": "https://portaldatransparencia.gov.br/download-de-dados/cnep/20261208",
-      "sha256": "34351d82938aaee9ed3dd2288969860d1ac84756193d87f4ccb7f53272147bae",
-      "bytes": 209619
+      "date": "20261209",
+      "source": "https://portaldatransparencia.gov.br/download-de-dados/cnep/20261209",
+      "sha256": "3459c43bcb2232827a1f5ccae33c5e487c44a044c2819d9ce3d45ce6b2f83ce7",
+      "bytes": 213184
     }
   }
 }
